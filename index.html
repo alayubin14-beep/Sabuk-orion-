@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <title>EARTHORIA — Tiga Bintang Sabuk Orion</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app">
+    <div id="stage"><canvas id="screen" width="540" height="960"></canvas></div>
+
+    <div id="splash">
+      <button id="btnStart" aria-label="Putar video">▶</button>
+    </div>
+
+    <div id="controls">
+      <input id="seek" type="range" min="0" max="1000" value="0" aria-label="Posisi video">
+      <div class="row">
+        <button id="btnPlay" aria-label="Putar">▶</button>
+        <button id="btnRestart" aria-label="Ulang">↺</button>
+        <span id="time">0:00 / 0:00</span>
+        <span class="spacer"></span>
+        <select id="quality" aria-label="Kualitas">
+          <option value="low">405p</option>
+          <option value="mid">540p</option>
+          <option value="high">720p</option>
+          <option value="full">1080p</option>
+        </select>
+        <button id="btnRec" aria-label="Rekam dan unduh video">⏺</button>
+        <button id="btnFull" aria-label="Layar penuh">⛶</button>
+      </div>
+      <div id="status">Memuat…</div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/shaders.js"></script>
+  <script src="js/scene.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
